@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --main_color: #6610f2;
+}
+.text-main{
+    color: var(--main_color);
+}
+header{
+    background-image: url(../images/about.jpg);
+    background-position: center center;
+    background-size: cover;
+}
+.icons{
+    width: 2rem;
+    height: 2rem;
+    color: rgb(27, 6, 59);
+}
+.icons:hover{
+    color: rgb(152, 5, 5);
+}
+.logo{
+    width: 4rem;
+}
+.navbar .nav-link:hover {
+    color: #72071ea5; 
+}
+.title h2{
+    font-size: 5rem;
+    font-weight: 900;
+    color: #f4f4f4;
+    letter-spacing: 5px;
+}
+.title h3{
+    font-size: 2.5rem;
+    color: black;
+   font-weight: 900;
+}
+#About{
+    background-color: #ccc;
+}
+.client_feedback{
+    border: solid 5px #f1f1f1;
+}
+.client_img{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: solid 5px #f4f4f4 ;
+    transform: translateY(50%);
+    -webkit-transform: translateY(50%);
+    -moz-transform: translateY(50%);
+    -ms-transform: translateY(50%);
+    -o-transform: translateY(50%);
+}
+.client_feedback h6{
+   position: relative;
+}
+.client_feedback h6::after{
+    content: '';
+    width: 10%;
+    height: 2px;
+    background-color: var(--main_color);
+    position: absolute;
+    top: 100%;
+    left: 45%;
+}
+.carousel-indicators [data-bs-target] {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+   
+    text-indent: 0;
+    border: solid 3px #fff;
+}
+.about-desc{
+    margin-top: -30px;
+}
+.about-content{
+    margin-top: -40px;
+}
