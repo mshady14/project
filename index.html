@@ -94,9 +94,8 @@
            <h2 class="  m-0 ">ABOUT</h2>
              <h3 class=" m-0 position-absolute">ABOUT</h3>
         </div>
-      </div>
-      
-        <p class="text-muted text-center mb-5 about-desc" >Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque, facilis?</p>
+     
+        <p class="text-muted text-center  about-desc" >Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque, facilis?</p>
         <div class="container about-content"> 
             <div class="row mt-4">
                 <div class="col-md-4">
@@ -112,6 +111,8 @@
 
             </div>
         </div>
+         </div>
+      
 
      </section>
     <!-- About Section End -->
@@ -123,7 +124,7 @@
             <h3 class=" m-0 position-absolute">TESTIMONIAL</h3>
         </div>
 
-        </div>
+       
         
         <div id="carouselExampleIndicators" class="carousel slide w-75 mx-auto mt-4 " data-bs-ride="carousel">
 
@@ -161,40 +162,221 @@
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2">  <img src="images/commentor-item3.jpg" class="w-100 rounded-circle" alt=""> </button>
     <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"> <img src="images/commentor-item2.jpg" class="w-100 rounded-circle" alt=""></button>
   </div>
+   </div>
       </section>
       <!-- Testimonials Section End -->
        <!-- Portfolio Section -->
-        <section id="Portfolio" >
-          <div class="container-fluid py-5">
+        <section id="Portfolio"  class="bg-light">
+          <div class="container-fluid  py-5">
               <div class="title position-relative d-flex justify-content-center align-items-center  ">
               <h2 class="  m-0 ">PORTFOLIO</h2>
                 <h3 class=" m-0 position-absolute">PORTFOLIO</h3>
             </div>
-          </div>
           
-            <div class="container"> 
-                <div class="row mt-4">
-                    <div class="col-md-4 mb-4">
-                        <img src="images/1.jpg" alt="portfolio" class="w-100 shadow-lg">
+          
+           
+                <div class="row  mt-4 g-3">
+                    <div class="col-md-4 col-sm-6 " data-bs-toggle="modal"  data-bs-target="#exampleModal">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
                     </div>
-                    <div class="col-md-4 mb-4">
-                      <img src="images/2.jpg" alt="portfolio" class="w-100 shadow-lg">
-                  </div>
-                  <div class="col-md-4 mb-4">
-                      <img src="images/3.jpg" alt="portfolio" class="w-100 shadow-lg">
-                  </div>
-                  <div class="col-md-4 mb-4">
-                      <img src="images/5.jpg" alt="portfolio" class="w-100 shadow-lg">
-                  </div>
-                  <div class="col-md-4 mb-4">
-                      <img src="images/3.jpg" alt="portfolio" class="w-100 shadow-lg">
-                  </div>
-                  <div class="col-md-4 mb-4">
-                      <img src="images/6.jpg" alt="portfolio" class="w-100 shadow-lg">
-                  </div>
-                </div>
+                    <div class="col-md-4 col-sm-6  " data-bs-toggle="modal"  data-bs-target="#exampleModal2" >
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6  ">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6  ">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6 ">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6 ">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
             </div>
+          </div>
+        </section>
+        <!-- Portfolio Section End -->
+         <!-- Button trigger modal -->
 
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog  modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/1.jpg" class="w-100" alt="">
+        <p class="text-muted lead">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci, dolore.</p>
+      </div>
+      
+    </div>
+  </div>
+</div>
+<!-- Modal2 -->
+<div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog  modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title 2</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/2.jpg" class="w-100" alt="">
+        <p class="text-muted lead">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci, dolore.</p>
+      </div>
+      
+    </div>
+  </div>
+</div>
+<!-- nav&tabs -->
+ <div class="container">
+  <ul class="nav nav-tabs d-flex justify-content-center" id="myTab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true">Home</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane" aria-selected="false">Profile</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact-tab-pane" type="button" role="tab" aria-controls="contact-tab-pane" aria-selected="false">Contact</button>
+  </li>
+ 
+</ul>
+<div class="tab-content" id="myTabContent">
+  <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0">     <div class="row  mt-4 g-3">
+                    <div class="col-md-4 col-sm-6 " data-bs-toggle="modal"  data-bs-target="#exampleModal">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6  " data-bs-toggle="modal"  data-bs-target="#exampleModal2" >
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6  ">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6  ">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6 ">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6 ">
+                      <div class="services_item position-relative">
+                        <img src="images/post-1.jpg" alt="portfolio" class="w-100 shadow-lg">
+                        <div class="layer     d-flex justify-content-center align-items-center  ">
+                          <h3>project</h3>
+                        </div>
+                      </div>
+                    </div>
+            </div></div>
+  <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">     <div class="row mt-4">
+                <div class="col-md-4">
+                    <img src="images/about/profile.jpg" alt="profile" class="shadow-lg w-100 mb-5">
+                </div>
+                <div class="col-md-7 d-flex align-items-center offset-md-1"> 
+                    <div class="mt-md-0 mt-4">
+
+                        <h2 class=" text-main  fw-bold">Robin Steel</h2>
+                        <p class="text-muted lead ">Creative UI/UX Designer</p>
+                        <p class="text-muted mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat quidem nostrum dignissimos ipsam non est natus consequuntur blanditiis voluptates doloribus ab porro enim, reprehenderit eum reiciendis odit repellendus quasi aut architecto. Natus laboriosam, itaque, fugiat reprehenderit distinctio temporibus necessitatibus voluptatum iure aperiam alias, odit ipsum! Tempora ipsa delectus excepturi voluptates.</p>
+                    </div>
+
+            </div>
+        </div></div>
+  <div class="tab-pane fade d-flex justify-content-center" id="contact-tab-pane" role="tabpanel" aria-labelledby="contact-tab" tabindex="0">   <div class="soical_media d-flex  gap-2  py-2 "> 
+                
+                  
+                <div class="icons d-flex justify-content-center align-items-center border border-white p-2 rounded-circle">
+                    <i class="fab fa-facebook-f"></i>
+                   
+                </div>
+                <div class="icons d-flex justify-content-center align-items-center border border-white p-2 rounded-circle">
+                    <i class="fab fa-twitter"></i>
+                   
+                </div>
+                <div class="icons d-flex justify-content-center align-items-center border border-white p-2 rounded-circle">
+                    <i class="fab fa-instagram"></i>
+                   
+                </div>
+                <div class="icons d-flex justify-content-center align-items-center border border-white p-2 rounded-circle">
+                    <i class="fab fa-youtube"></i>
+                   
+                </div>
+                <div class="icons d-flex justify-content-center align-items-center border border-white p-2 rounded-circle">
+                    <i class="fab fa-linkedin-in"></i>
+                   
+                </div>
+                <div class="icons d-flex justify-content-center align-items-center border border-white p-2 rounded-circle">
+                    <i class="fab fa-github"></i>
+                   
+                </div>
+               
+        </div></div>
+</div>
+
+ </div>
+
+ 
+             
     
  
 
